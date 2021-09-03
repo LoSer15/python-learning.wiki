@@ -34,14 +34,14 @@ Dari empat tipe data di atas, masih ada tipe-tipe data yang lainnya salah satu s
 
 ***
        Contoh program pada variabel:
-                                    nama = "Dwi Suhariadi"
-                                    print(nama)
+                                    animals = "Elephant"
+                                    print(animals)
 
-                                    umur = 21
-                                    print(umur) 
+                                    height = 3.2
+                                    print(height,"m") 
 
-                                    tinggi_badan = 170.3
-                                    print(tinggi_badan) 
+                                    weight = 4000
+                                    print(weight,"kg") 
 
-                                    menikah = False
-                                    print(menikah) 
+                                    is_Animal = True
+                                    print(is_Animal) 
