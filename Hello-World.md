@@ -1,6 +1,6 @@
 Pada program ini, kita akan mempelajari bagaiamana cara mengeksekusi program yang kita buat yaitu dengan menulis kode `print()`. Kode ini berfungsi sebagai pengeksekusi program sehingga ketika dijalankan kode tersebut akan menampilkan program yang kita buat tadi.
 
-Contoh:
+     Contoh:
              print("Hello World")
              print("Welcome to my Github")
              print("Enjoy!")
