@@ -1,2 +1,2 @@
 # Python Learning
-Repository ini digunakan sebagai dokumentasi saya dalam proses belajar python
+this repo is used as my progress in learning python
